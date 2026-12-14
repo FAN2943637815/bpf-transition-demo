@@ -7,3 +7,4 @@ outputs/
 *.xlsx
 *.docx
 .env
+build/

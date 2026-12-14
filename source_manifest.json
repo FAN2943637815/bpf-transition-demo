@@ -1,0 +1,65 @@
+[
+  {
+    "source_path": "src/commonMath/CommonStatistics.java",
+    "public_path": "java_src/commonMath/CommonStatistics.java",
+    "original_sha256": "77d2c283ac7ae91a176d3605ac7c4d3d0d4df767fd220aa401e2ceb7e75e4b88",
+    "public_sha256": "afa3ee8b4df5d3f0155415a96663f8c38b65b9992d54977d2638282f57db6d37",
+    "source_encoding": "GB18030",
+    "lines": 197,
+    "changes": "Encoding and line endings normalized only; logic and author comments retained."
+  },
+  {
+    "source_path": "src/commonMath/CommonProbability.java",
+    "public_path": "java_src/commonMath/CommonProbability.java",
+    "original_sha256": "13684d14258e47d20e40331499498563c850016a4f9d50547ad9689afb68d8f2",
+    "public_sha256": "dca378e6d4b6a6263f92fd9deecce4ab7d77f2134c71aa23c5a45279e24380f5",
+    "source_encoding": "GB18030",
+    "lines": 94,
+    "changes": "Encoding and line endings normalized only; logic and author comments retained."
+  },
+  {
+    "source_path": "src/commonMath/LeastSquaresFitMethod.java",
+    "public_path": "java_src/commonMath/LeastSquaresFitMethod.java",
+    "original_sha256": "09656a1b8c6a1d2aa37057673afbfc2586f26b9b05ce7d5ed80747d353acdc65",
+    "public_sha256": "be6d8de2f949b85fdef5c9ff618f003dc0832d6afaae0b0f10db9f718b8863e8",
+    "source_encoding": "GB18030",
+    "lines": 74,
+    "changes": "Encoding and line endings normalized only; logic and author comments retained."
+  },
+  {
+    "source_path": "src/commonTool/ArrayTool.java",
+    "public_path": "java_src/commonTool/ArrayTool.java",
+    "original_sha256": "c609d4ba2abb099994097f14c6e2435f2bd995ee3cd2482641e1ab1e3295669f",
+    "public_sha256": "78e12f9860efba8ec66731b3c93a8fd51b16908e1cee0cbdf7e93de1fde4f9dc",
+    "source_encoding": "GB18030",
+    "lines": 311,
+    "changes": "Encoding and line endings normalized only; logic and author comments retained."
+  },
+  {
+    "source_path": "src/commonTool/ArrayToVector.java",
+    "public_path": "java_src/commonTool/ArrayToVector.java",
+    "original_sha256": "da61c8dbf8c7827a2a6beb9baf970bb713e5a22f27d9618748fcc10e021e455f",
+    "public_sha256": "d653d4b0907912d35e43f16a3571f2d39099c93f994fe1f71dc2d16af0de4a62",
+    "source_encoding": "GB18030",
+    "lines": 92,
+    "changes": "Encoding and line endings normalized only; logic and author comments retained."
+  },
+  {
+    "source_path": "src/commonTool/VectorToArray.java",
+    "public_path": "java_src/commonTool/VectorToArray.java",
+    "original_sha256": "deb3222ac25c524c48fa5c05cc9de4ce7ad7d9107d08e203172da8b5bfa8d2e2",
+    "public_sha256": "42a959aa1ece9a65af4140b3de153d6106d930874502131e6e5f35048fb3c5ac",
+    "source_encoding": "GB18030",
+    "lines": 118,
+    "changes": "Encoding and line endings normalized only; logic and author comments retained."
+  },
+  {
+    "source_path": "src/commonMath/MathFunction.java",
+    "public_path": "java_src/commonMath/MathFunction.java",
+    "original_sha256": "4dd23782d4610d5b3851fbec03b870927f4573882a97101bd970d47baa246b4f",
+    "public_sha256": "27b8e95544295587301e876cc5ce05423bd98301ee312bd3e27ee406f4615972",
+    "source_encoding": "GB18030",
+    "lines": 23,
+    "changes": "Encoding and line endings normalized only; logic and author comments retained."
+  }
+]

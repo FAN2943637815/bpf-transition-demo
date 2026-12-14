@@ -4,9 +4,13 @@ Companion demonstration for **Effects of Transition Structures on Bayesian Postp
 
 ## Scope and availability
 
-This repository explains the computational logic of interval-transition (ITS) and adjacent-transition (ATS) Bayesian postprocessing at lead times of 1–10 days. It is an independently written educational implementation, not the original Java research software. All included inputs are synthetic. No original source code, station observations, ECMWF–SWAT hindcasts, calibrated parameters, SWAT projects, or manuscript numerical results are distributed.
+This repository explains the computational logic of interval-transition (ITS) and adjacent-transition (ATS) Bayesian postprocessing at lead times of 1–10 days. The Python example is independently written. The expanded deposit also includes seven selected original Java supporting utilities; see [source scope](docs/source_scope.md). It is not the complete Java research software. All included inputs are synthetic. No core research source code, station observations, ECMWF–SWAT hindcasts, calibrated parameters, SWAT projects, or manuscript numerical results are distributed.
 
 **This repository cannot reproduce or authenticate the manuscript tables and figures.** It provides public access to a limited methodological demonstration, not a complete open-data deposit. Journal acceptance of this disclosure must be determined by the editor.
+
+## Selected original Java utilities
+
+`java_src/` now provides seven original support classes (909 lines including comments and blank lines), plus a new runnable `SupportDemo.java`. They cover statistics, empirical probabilities, least-squares regression and array conversion. See [compile instructions and module inventory](docs/source_scope.md) and [byte-level provenance](source_manifest.json). Core posterior estimation and experiment drivers remain withheld.
 
 ## Run
 
@@ -42,6 +46,6 @@ The manuscript reports six upper Yangtze stations, a Bayesian calibration period
 
 ## Citation and reuse
 
-Cite the manuscript title and authors as listed in the eventual published article, and cite this repository URL with a commit identifier. No article DOI or archival DOI is asserted. Original demonstration code is provided under the MIT license; synthetic data are released under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+Cite the manuscript title and authors as listed in the eventual published article, and cite this repository URL with a commit identifier. No article DOI or archival DOI is asserted. Independently written demonstration code is provided under the MIT license. Legacy Java files retain existing attribution and have separate reuse conditions explained in `docs/source_scope.md`; synthetic data are released under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
 
 Repository organization was informed by the public [reservoir demonstration example](https://github.com/FAN2943637815/endogenous-reservoir-storage-demo); no implementation was copied.

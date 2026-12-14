@@ -1,3 +1,5 @@
+Scope: independently authored demonstration files only. Legacy Java utilities in java_src/commonMath and java_src/commonTool retain existing notices; see docs/source_scope.md.
+
 MIT License
 
 Copyright (c) 2026 BPF transition demonstration contributors
